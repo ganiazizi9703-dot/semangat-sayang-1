@@ -1,0 +1,52 @@
+/* Mengatur gaya dasar untuk seluruh halaman */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+    text-align: center;
+}
+
+/* Gaya untuk header */
+header {
+    background-color: #3498db;
+    color: white;
+    padding: 20px 0;
+    margin-bottom: 20px;
+}
+
+/* Gaya untuk konten utama */
+main {
+    padding: 20px;
+    background-color: white;
+    width: 80%;
+    margin: 0 auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Gaya untuk tombol */
+#tombolAksi {
+    background-color: #e74c3c;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin: 15px 0;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+#tombolAksi:hover {
+    background-color: #c0392b;
+}
+
+/* Gaya untuk footer */
+footer {
+    margin-top: 30px;
+    padding: 10px 0;
+    background-color: #ccc;
+    color: #333;
+}
